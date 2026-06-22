@@ -1,0 +1,4 @@
+interface:
+  display_name: "GameMaker Manual"
+  short_description: "Search local GameMaker manual docs"
+  default_prompt: "Use $gamemaker-manual to look up a GML function in the local GameMaker manual."

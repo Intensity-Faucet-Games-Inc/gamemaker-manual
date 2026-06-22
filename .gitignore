@@ -1,0 +1,16 @@
+*.sqlite
+*.sqlite-*
+*.db
+*.zip
+*.html
+*.htm
+*.pyc
+__pycache__/
+.DS_Store
+.codex/cache/
+logs/
+*.log
+manual/
+manual-exports/
+RoboHelp/
+GMS2-Robohelp*.zip
